@@ -12,3 +12,4 @@ Extreme Gradient Boosting (XGBoost)	      XGBClassifier
 Code modifications:
 Line 40: candidate_model = RandomForestClassifier
 Line 56: final_model = RandomForestClassifier
+We have also uploaded a html file of the notebook that contains all the outputs.
